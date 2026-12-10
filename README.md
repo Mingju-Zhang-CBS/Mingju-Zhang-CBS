@@ -31,6 +31,12 @@ I build testable research systems that connect financial evidence, models and de
 
 [Code & methods](https://github.com/Mingju-Zhang-CBS/market-making-lab) · [Demand experiment](https://github.com/Mingju-Zhang-CBS/market-making-lab/blob/main/reports/demand/REPORT.md)
 
+### 04 / Governed Alpha Factory
+
+**Which equity signals survive multiple testing?** This point-in-time study of the top 3,000 U.S. stocks by market cap records all 13 factor trials and compares three factor admission rules. Gross profitability was the only factor to pass all four statistical screens. The governed portfolio led in validation and trailed both comparison portfolios in the frozen 2021–2024 holdout.
+
+[Code & methods](https://github.com/Mingju-Zhang-CBS/governed-alpha-factory) · [Corrected results](https://github.com/Mingju-Zhang-CBS/governed-alpha-factory/blob/main/reports/costs/REPORT_COSTS.md) · [Frozen 2025 test](https://github.com/Mingju-Zhang-CBS/governed-alpha-factory/blob/main/reports/fresh2025/REPORT_FRESH2025.md)
+
 ## Connected studies
 
 **[Macro Rates Research](https://github.com/Mingju-Zhang-CBS/macro-rates-research)** connects policy calendars with real public Treasury curve-risk attribution. DV01 and prior-PCA hedges retain losses; model P&L, executable quotes and funding assumptions remain distinct.
@@ -39,7 +45,7 @@ I build testable research systems that connect financial evidence, models and de
 |---|---|
 |[Financial Text](https://github.com/Mingju-Zhang-CBS/financial-text-validation)|Does text add information beyond prices? [Company-news B0/B1/B2 results](https://github.com/Mingju-Zhang-CBS/financial-text-validation/blob/main/docs/company-news/STRATEGY_COMPARISON.md) establish no positive net increment; costed losses and conditional settlement limits are retained.|
 |[Systematic Strategies](https://github.com/Mingju-Zhang-CBS/systematic-strategy-lab)|Does implementation survive timing, funding and costs? Commodity risk and [intraday source evidence](https://github.com/Mingju-Zhang-CBS/systematic-strategy-lab/blob/main/docs/INTRADAY_EVIDENCE.md) connect quote-source identity, publication evidence and failed execution.|
-|[Agentic Research](https://github.com/Mingju-Zhang-CBS/agentic-quant-research)|Can candidate selection and recovery remain auditable?|
+|[Agentic Research](https://github.com/Mingju-Zhang-CBS/agentic-quant-research)|Synthetic precursor to Governed Alpha Factory, focused on candidate validation, frozen selection and reproducible recovery.|
 |[Defined Outcomes](https://github.com/Mingju-Zhang-CBS/defined-outcome-research)|How do entry time, fees and option costs change protection?|
 
 ## Background & approach
